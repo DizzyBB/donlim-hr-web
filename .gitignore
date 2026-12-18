@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+/frontend/public/build/
+/frontend/public/hot
+/frontend/public/storage
