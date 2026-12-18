@@ -1,0 +1,11 @@
+# Terminal 1 (Frontend)
+cd "/Users/macbook/Donlim HR/frontend" && php artisan serve --port=8000
+
+# Terminal 2 (Backend)
+cd "/Users/macbook/Donlim HR/backend" && php artisan serve --port=8001
+
+# Terminal 3 (Link Website / Portal Kandidat)
+cloudflared tunnel --url http://127.0.0.1:8000
+
+# Terminal 4 (Link Admin Panel HR — tambahkan /admin di belakang linknya)
+cloudflared tunnel --url http://127.0.0.1:8001
